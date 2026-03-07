@@ -6,7 +6,7 @@ import java.util.Comparator;
 
 //filters students according to a provided StudentFilter
 public class StudentAnalyzer {
-    public static List<Student> filter(List<Student> students, StudentFilter filter) {
+    public static List<Student> filter(List<Student> students, StudentFilter filter) { // null check for student lists to prevent NullPointerException
         List<Student> result = new ArrayList<>();
 
         for (Student s : students) {
@@ -23,7 +23,7 @@ public class StudentAnalyzer {
     //calculates average gpa from the list of students
     public static double averageGpa(List<Student> students) {
         if (students.isEmpty()) {
-            return 0;
+            return 0; // this was good to add/check!
         }
         double total = 0;
         for (Student s : students) {

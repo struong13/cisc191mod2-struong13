@@ -8,7 +8,7 @@ public class Main {
     public static void main(String[] args) {
 
         // TODO create students
-        List<Student> students = new ArrayList<>();
+        List<Student> students = new ArrayList<>(); // extract info to method helper to prevent problems when lists get larger
 
         students.add(new Student("Lexie", 4.0, 101));
         students.add(new Student("Ivy", 3.9, 102));
